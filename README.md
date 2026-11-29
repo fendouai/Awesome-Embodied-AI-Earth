@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-11-26 (Asia/Shanghai)
+**Last updated:** 2026-11-29 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -111,6 +111,7 @@
 - **Neural Implicit Representation for Bathymetry Estimation using Sidescan Sonar Imagery** — Tianxiang Lin et al. (2026) [[arXiv](https://arxiv.org/abs/2611.33118)] — _Neural implicit representation for seafloor bathymetry estimation from AUV sidescan sonar imagery._
 - **One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics** — Shuaijun Liu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.34925)] — _OneOcean: data-grounded marine-robotics simulation suite and benchmark with real bathymetry, currents, tides and optional pollution fields._
 - **GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision** — Fadi Abdeladhim Zidi et al. (2026) [[arXiv](https://arxiv.org/abs/2611.34218)] — _GeoCAM: self-supervised side-scan sonar ↔ underwater optical representation learning supervised by geographic overlap, for benthic habitat mapping._
+- **Joint-ID: Transformer-based Joint Image Enhancement and Depth Estimation for Underwater Environments** — Geonmo Yang et al. (2026) [[arXiv](https://arxiv.org/abs/2611.22212)] — _Transformer that jointly enhances underwater images and estimates depth for visually guided underwater robots._
 
 ### Construction & Infrastructure / 建筑与基础设施
 
@@ -151,6 +152,9 @@
 - **I See You: Initial Multi-Robot LiDAR Registration with Mutual-Observation Checks** — Jonathan Lichtenfeld, Oskar von Stryk (2026) [[arXiv](https://arxiv.org/abs/2611.26276)] — _Infrastructure-free initial multi-robot LiDAR registration with mutual-observation checks, motivated by parallel SAR coverage._
 - **Drone Navigation for Fast, Safe Emergency Response** — Pranav Nedunghat et al. (2026) [[arXiv](https://arxiv.org/abs/2611.19818)] — _Real-time minimum-time UAV trajectories with obstacle-avoidance guarantees for emergency supply delivery and survivor search._
 - **A ROS2 based Human-In-The-Loop Framework for UAV Search and Rescue Operations** — Anubhav Pandey et al. (2026) [[arXiv](https://arxiv.org/abs/2611.29507)] — _ROS2 human-in-the-loop framework for UAV search-and-rescue operations._
+- **Real-Time On-Drone Hyperspectral Anomaly Detection for Wilderness Search and Rescue** — Jacqueline Liu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.27017)] — _On-drone hyperspectral anomaly pipeline (SABL) that groups spectral anomalies into candidate regions for wilderness search and rescue._
+- **RESCUE Jumper: A Centimeter-Scale Rolling and Jumping Robot for Search and Rescue** — Kiran Marques et al. (2026) [[arXiv](https://arxiv.org/abs/2611.23531)] [[Code](https://github.com/kmarques-24/Jumper_Materials)] — _125 g centimeter-scale robot that rolls and jumps, reusing its wheel actuators to clear steps and gaps in confined search-and-rescue spaces._
+- **Event-Based Person Detection for Maritime UAV Search** — Zijie Ning et al. (2026) [[arXiv](https://arxiv.org/abs/2611.23088)] — _Event-camera person detection for maritime UAV search, more robust to exposure blur than frame detectors, with onboard timing on a Jetson Orin Nano._
 
 ### Environmental & Hydrological Monitoring / 环境与水文监测
 
@@ -165,6 +169,7 @@
 - **Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs** — Seung Woo Han et al. (2026) [[arXiv](https://arxiv.org/abs/2611.12205)] — _Graph-based reinforcement learning for sequential rendezvous and fleet management of patrolling unmanned surface vehicles._
 - **In Situ Monitoring and Predictive Modeling of Harmful Algal Blooms with Autonomous Surface Vehicles** — Nenyi Kweku Nkensen Dadson et al. (2026) [[arXiv](https://arxiv.org/abs/2611.18501)] — _BlueBoat ASV field system for in-situ water-quality / harmful algal bloom monitoring with a depth-controlled sonde, side-scan sonar, and event-camera payloads (Lake Pontchartrain)._
 - **Better Calibrated, Better Planned: Uncertainty-Aware Multi-ASV Informative Path Planning for Oil Spill Monitoring** — Alejandro Casado-Pérez et al. (2026) [[arXiv](https://arxiv.org/abs/2611.21783)] — _Uncertainty-calibrated informative path planning for multi-ASV oil-spill monitoring under time and energy limits._
+- **Worth Another Look: Constrained World-Model Planning for Visual Inspection** — Ziyue Kang et al. (2026) [[arXiv](https://arxiv.org/abs/2611.24187)] — _Constrained world-model planning that budgets detector queries, crops, and enhancements for visual inspection under tight compute limits._
 
 ## Datasets / 数据集
 

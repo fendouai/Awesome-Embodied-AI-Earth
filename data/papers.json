@@ -980,5 +980,70 @@
       "hydro"
     ],
     "code": ""
+  },
+  {
+    "id": "2611.27017",
+    "title": "Real-Time On-Drone Hyperspectral Anomaly Detection for Wilderness Search and Rescue",
+    "year": "2026",
+    "authors": "Jacqueline Liu et al.",
+    "url": "https://arxiv.org/abs/2611.27017",
+    "tags": [
+      "disaster",
+      "uav",
+      "search-and-rescue"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2611.23531",
+    "title": "RESCUE Jumper: A Centimeter-Scale Rolling and Jumping Robot for Search and Rescue",
+    "year": "2026",
+    "authors": "Kiran Marques et al.",
+    "url": "https://arxiv.org/abs/2611.23531",
+    "tags": [
+      "disaster",
+      "search-and-rescue",
+      "locomotion"
+    ],
+    "code": "https://github.com/kmarques-24/Jumper_Materials"
+  },
+  {
+    "id": "2611.23088",
+    "title": "Event-Based Person Detection for Maritime UAV Search",
+    "year": "2026",
+    "authors": "Zijie Ning et al.",
+    "url": "https://arxiv.org/abs/2611.23088",
+    "tags": [
+      "disaster",
+      "uav",
+      "marine",
+      "search-and-rescue"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2611.22212",
+    "title": "Joint-ID: Transformer-based Joint Image Enhancement and Depth Estimation for Underwater Environments",
+    "year": "2026",
+    "authors": "Geonmo Yang et al.",
+    "url": "https://arxiv.org/abs/2611.22212",
+    "tags": [
+      "underwater",
+      "perception"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2611.24187",
+    "title": "Worth Another Look: Constrained World-Model Planning for Visual Inspection",
+    "year": "2026",
+    "authors": "Ziyue Kang et al.",
+    "url": "https://arxiv.org/abs/2611.24187",
+    "tags": [
+      "environmental-monitoring",
+      "world-model",
+      "inspection"
+    ],
+    "code": ""
   }
 ]
