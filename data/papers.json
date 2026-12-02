@@ -1045,5 +1045,83 @@
       "inspection"
     ],
     "code": ""
+  },
+  {
+    "id": "2612.01340",
+    "title": "A Physics-Informed EKF with Cross-Covariance Awareness for Underwater Navigation",
+    "year": "2026",
+    "authors": "Arup Kumar Sahoo and Itzik Klein",
+    "url": "https://arxiv.org/abs/2612.01340",
+    "tags": [
+      "underwater",
+      "navigation",
+      "auv"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2611.41707",
+    "title": "Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity",
+    "year": "2026",
+    "authors": "Akash Kumar and Jagadeesh Kadiyam",
+    "url": "https://arxiv.org/abs/2611.41707",
+    "tags": [
+      "underwater",
+      "locomotion",
+      "simulation"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2611.37054",
+    "title": "TEOD-Planner: Tracking-Error-Aware Whole-Body Planning for USVs in Narrow Waterways",
+    "year": "2026",
+    "authors": "Tianren Liu et al.",
+    "url": "https://arxiv.org/abs/2611.37054",
+    "tags": [
+      "marine",
+      "usv",
+      "planning"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2611.38779",
+    "title": "5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview",
+    "year": "2026",
+    "authors": "Benjamin Kiefer et al.",
+    "url": "https://arxiv.org/abs/2611.38779",
+    "tags": [
+      "marine",
+      "underwater",
+      "benchmark"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2611.38817",
+    "title": "Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation",
+    "year": "2026",
+    "authors": "Abhishek Seetharamu et al.",
+    "url": "https://arxiv.org/abs/2611.38817",
+    "tags": [
+      "infrastructure",
+      "navigation",
+      "benchmark"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2611.40643",
+    "title": "Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue",
+    "year": "2026",
+    "authors": "Deokyun Kim et al.",
+    "url": "https://arxiv.org/abs/2611.40643",
+    "tags": [
+      "disaster",
+      "uav",
+      "search-and-rescue"
+    ],
+    "code": "https://github.com/DeokyunKim/OVD-forest-search"
   }
 ]

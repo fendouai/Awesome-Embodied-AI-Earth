@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-11-29 (Asia/Shanghai)
+**Last updated:** 2026-12-02 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -112,6 +112,10 @@
 - **One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics** — Shuaijun Liu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.34925)] — _OneOcean: data-grounded marine-robotics simulation suite and benchmark with real bathymetry, currents, tides and optional pollution fields._
 - **GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision** — Fadi Abdeladhim Zidi et al. (2026) [[arXiv](https://arxiv.org/abs/2611.34218)] — _GeoCAM: self-supervised side-scan sonar ↔ underwater optical representation learning supervised by geographic overlap, for benthic habitat mapping._
 - **Joint-ID: Transformer-based Joint Image Enhancement and Depth Estimation for Underwater Environments** — Geonmo Yang et al. (2026) [[arXiv](https://arxiv.org/abs/2611.22212)] — _Transformer that jointly enhances underwater images and estimates depth for visually guided underwater robots._
+- **A Physics-Informed EKF with Cross-Covariance Awareness for Underwater Navigation** — Arup Kumar Sahoo and Itzik Klein (2026) [[arXiv](https://arxiv.org/abs/2612.01340)] — _Cross-covariance-aware physics-informed EKF for AUV inertial/DVL navigation, evaluated on real trajectories._
+- **Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity** — Akash Kumar and Jagadeesh Kadiyam (2026) [[arXiv](https://arxiv.org/abs/2611.41707)] — _Same-leg Gazebo and Stonefish co-simulation of seabed and shoreline walking loads, including buoyancy, drag, and added mass._
+- **TEOD-Planner: Tracking-Error-Aware Whole-Body Planning for USVs in Narrow Waterways** — Tianren Liu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.37054)] — _Deforms a USV's whole-body occupancy from predicted tracking error for collision-free planning in narrow waterways, with real obstacle-course runs._
+- **5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview** — Benjamin Kiefer et al. (2026) [[arXiv](https://arxiv.org/abs/2611.38779)] *(WACV 2027 workshop)* — _MaCVi 2027 tracks for 3D sonar diver detection, embedded underwater restoration and segmentation, and boat monocular visual odometry._
 
 ### Construction & Infrastructure / 建筑与基础设施
 
@@ -128,6 +132,7 @@
 - **When to Trust the BIM: Identifiability-Aware LiDAR-Inertial--BIM Fusion under As-Built Deviations** — Yujie Zhang et al. (2026) [[arXiv](https://arxiv.org/abs/2611.09045)] — _Identifiability-aware LIO–BIM fusion that accounts for as-built deviations during robot localization._
 - **Reading the Room: Scale-ambiguous Semantic Registration of Sparse VSLAM Maps to Floor Plans in Partially Built Environments** — Bjorn Stragier et al. (2026) [[arXiv](https://arxiv.org/abs/2610.29647)] — _Registers scale-ambiguous VSLAM maps to 2D floor plans in partially built sites, for robotic construction tasks such as progress tracking._
 - **Multi-Agent Coordination Through Stigmergy for Canal Network Formation on Real Terrain** — Jordan Kennedy et al. (2026) [[arXiv](https://arxiv.org/abs/2611.32966)] — _Beaver-inspired stigmergic coordination of terrain-modifying robot swarms for canal-network construction on real landscapes._
+- **Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation** — Abhishek Seetharamu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.38817)] — _MuJoCo/Gymnasium tunnel benchmark reconstructed from real LiDAR, with a Unitree B2 quadruped for GNSS-denied infrastructure navigation._
 
 ### Disaster Prevention & Response / 灾害防治与应急
 
@@ -155,6 +160,7 @@
 - **Real-Time On-Drone Hyperspectral Anomaly Detection for Wilderness Search and Rescue** — Jacqueline Liu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.27017)] — _On-drone hyperspectral anomaly pipeline (SABL) that groups spectral anomalies into candidate regions for wilderness search and rescue._
 - **RESCUE Jumper: A Centimeter-Scale Rolling and Jumping Robot for Search and Rescue** — Kiran Marques et al. (2026) [[arXiv](https://arxiv.org/abs/2611.23531)] [[Code](https://github.com/kmarques-24/Jumper_Materials)] — _125 g centimeter-scale robot that rolls and jumps, reusing its wheel actuators to clear steps and gaps in confined search-and-rescue spaces._
 - **Event-Based Person Detection for Maritime UAV Search** — Zijie Ning et al. (2026) [[arXiv](https://arxiv.org/abs/2611.23088)] — _Event-camera person detection for maritime UAV search, more robust to exposure blur than frame detectors, with onboard timing on a Jetson Orin Nano._
+- **Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue** — Deokyun Kim et al. (2026) [[arXiv](https://arxiv.org/abs/2611.40643)] [[Code](https://github.com/DeokyunKim/OVD-forest-search)] — _How text-query wording changes open-vocabulary detection of people and belongings for micro-aerial-vehicle under-canopy search and rescue, with the ForestBelongings benchmark._
 
 ### Environmental & Hydrological Monitoring / 环境与水文监测
 
